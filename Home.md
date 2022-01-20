@@ -15,3 +15,5 @@ trim_trailing_whitespace = true
 [*.md]
 max_line_length = off
 trim_trailing_whitespace = false
+
+https://i.stack.imgur.com/kWvQ8.png
